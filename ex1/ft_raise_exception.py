@@ -16,34 +16,35 @@ def test_temperature() -> None:
     except ValueError as erreur:
         print(erreur)
 
-    print('\n')
+    print()
 
     print("Input data is'abc'")
     try:
         print(input_temperature("abc"))
     except ValueError as erreur021:
-        print(f"Caught input_temperature error:{erreur021}")
+        print(f"Caught input_temperature error: {erreur021}")
 
-    print('\n')
+    print()
 
     print("Input data is '100'")
     try:
         print(input_temperature("100"))
     except ValueError as erreur:
-        print(f"Caught input_temperature error:{erreur}")
-    print('\n')
+        print(f"Caught input_temperature error: {erreur}")
+    print()
 
     print("Input data is '-50'")
     try:
         print(input_temperature("-50"))
     except ValueError as erreur:
-        print(f"Caught input_temperature error:{erreur}")
+        print(f"Caught input_temperature error: {erreur}")
 
-    print('\n')
+    print()
 
     print("All tests completed - program didn’t crash!")
 
 
 if __name__ == "__main__":
-    print("=== Garden Temperature ===")
+    print("=== Garden Temperature Checker ===")
+    print()
     test_temperature()

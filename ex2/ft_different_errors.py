@@ -68,8 +68,10 @@ def test_error_types() -> None:
     ) as erreur:
         print(f"Caught {erreur.__class__.__name__}: {erreur}")
 
+    print()
     print("All error types tested successfully!")
 
 
 if __name__ == "__main__":
+    print("=== Garden Error Types Demo ===")
     test_error_types()

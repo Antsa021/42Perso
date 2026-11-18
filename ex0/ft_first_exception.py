@@ -16,7 +16,7 @@ def test_temperature() -> None:
     try:
         print(input_temperature("abc"))
     except ValueError as erreur021:
-        print(f"Caught input_temperature error:{erreur021}")
+        print(f"Caught input_temperature error: {erreur021}")
 
     print()
 
@@ -25,4 +25,5 @@ def test_temperature() -> None:
 
 if __name__ == "__main__":
     print("=== Garden Temperature ===")
+    print()
     test_temperature()

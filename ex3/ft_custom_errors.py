@@ -23,7 +23,7 @@ def testing() -> None:
 
     print()
 
-    print("Testing waterError...")
+    print("Testing WaterError...")
     try:
         raise WaterError("Not enough water in the tank!")
     except WaterError as erreur:
@@ -32,7 +32,7 @@ def testing() -> None:
 
     print()
 
-    print("catching all garden errors...")
+    print("Testing catching all garden errors...")
     try:
         raise PlantError("The tomato plant is wilting!")
     except GardenError as erreur:

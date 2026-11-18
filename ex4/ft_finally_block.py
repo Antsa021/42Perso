@@ -17,16 +17,36 @@ def water_plant(plant_name: str) -> None:
     if plant_name == plant_name.capitalize():
         print(f"Watering {plant_name}: [OK]")
     else:
-        raise PlantError(f"Invalid plant name to water: '{plant_name}'")
+        raise PlantError(
+            f"Invalid plant name to water: '{plant_name}'"
+        )
 
 
-def test_watering_system(Liste_plante: list[str]) -> None:
+def test_watering_system() -> None:
+    print("Testing valid plants...")
+    print("Opening watering system")
+
     try:
-        for plante in Liste_plante:
-            water_plant(plante)
+        water_plant("Tomato")
+        water_plant("Lettuce")
+        water_plant("Carrots")
     except PlantError as erreur:
-        print(f"Caught PlantError: {erreur} \n"
-              ".. ending tests and returning to main")
+        print(f"Caught PlantError: {erreur}")
+        return
+    finally:
+        print("Closing watering system")
+
+    print()
+
+    print("Testing invalid plants...")
+    print("Opening watering system")
+
+    try:
+        water_plant("Tomato")
+        water_plant("lettuce")
+    except PlantError as erreur:
+        print(f"Caught PlantError: {erreur}")
+        print(".. ending tests and returning to main")
         return
     finally:
         print("Closing watering system")
@@ -34,19 +54,9 @@ def test_watering_system(Liste_plante: list[str]) -> None:
 
 if __name__ == "__main__":
     print("=== Garden Watering System ===")
-
     print()
 
-    print("Testing valid plants...")
-    print("Opening watering system")
-    test_watering_system(["Tomato", "Lettuce", "Carrots"])
+    test_watering_system()
 
     print()
-
-    print("Testing invalid plants...")
-    print("Opening watering system")
-    test_watering_system(["Tomato", "lettuce"])
-
-    print()
-
     print("Cleanup always happens, even with errors!")
