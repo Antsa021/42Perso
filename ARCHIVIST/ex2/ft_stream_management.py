@@ -52,4 +52,9 @@ if lecture_reussie:
                   file=sys.stderr)
             print("Data not saved.")
         else:
-            print(f"Data saved in file '{nom_fichier}'.")
+            print(f"`Data saved in file '{nom_fichier}'.")
+
+
+print(secure_archive("test.txt", "w", "Bonjour 42"))
+print(secure_archive("test.txt"))
+print(secure_archive("inexistant.txt"))

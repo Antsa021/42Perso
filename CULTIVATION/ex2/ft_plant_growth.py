@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 class Plant:
     nom: str
     taille: float

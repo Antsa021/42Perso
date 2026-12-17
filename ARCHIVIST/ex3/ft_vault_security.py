@@ -13,3 +13,8 @@ def secure_archive(nom_fichier: str, action: str = "r",
             return (False, "action invalide")
     except OSError as erreur:
         return (False, str(erreur))
+
+
+print(secure_archive("caca", "w", "Bonjour 42"))
+print(secure_archive("test.txt"))
+print(secure_archive("inexistant.txt"))
